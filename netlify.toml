@@ -1,0 +1,5 @@
+[build]
+  functions = "netlify/functions"
+  # If your HTML files are inside a subfolder instead of the repo root,
+  # set that folder here, e.g. publish = "public"
+  publish = "."
